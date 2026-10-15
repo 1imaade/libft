@@ -1,4 +1,9 @@
+CC = cc
 CFLAGS = -Wall -Wextra -Werror
+MAIN = main.c
+SRC = ft_strlen.c
 
-build:
-	cc $(CFLAGS) ft_isalpha.c -o test
+
+all:
+	@$(CC) $(CFLAGS) $(MAIN) $(SRC) -o a
+	@./a

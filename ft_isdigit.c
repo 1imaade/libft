@@ -5,14 +5,14 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: aait-lac <aait-lac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/13 16:58:11 by aait-lac          #+#    #+#             */
-/*   Updated: 2026/10/13 16:58:18 by aait-lac         ###   ########.fr       */
+/*   Created: 2026/10/14 13:57:45 by aait-lac          #+#    #+#             */
+/*   Updated: 2026/10/14 13:57:50 by aait-lac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int isdigit(int c)
+int	ft_isdigit(int c)
 {
-	if () {
-	statements
-	}
+	if (c >= '0' && c <= '9')
+		return (1);
+	return (0);
 }
