@@ -15,7 +15,7 @@
 int main()
 {
 	
-	printf("%ld\n", ft_strlen("imad ait lachgar"));
+	printf("%d\n", ft_toupper('4'));
 
 
 
