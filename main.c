@@ -14,9 +14,7 @@
 
 int main()
 {
-	
-	printf("%d\n", ft_toupper('4'));
-
-
-
+	char s[10] = "imadachgr";
+	int c = 'h';
+	printf("%s\n", ft_strchr(s,c));
 }
