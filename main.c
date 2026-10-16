@@ -14,7 +14,9 @@
 
 int main()
 {
-	char s[10] = "imadachgr";
-	int c = 'h';
-	printf("%s\n", ft_strchr(s,c));
+	char src[10] = "imadtest";
+	char dest[10];
+
+	ft_memcpy(dest, src, 5);
+	printf("%s", dest);
 }
