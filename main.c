@@ -11,12 +11,11 @@
 /* ************************************************************************** */
 #include "libft.h"
 #include <stdio.h>
-
+#include <string.h>
 int main()
 {
-	char src[10] = "imadtest";
-	char dest[10];
-
-	ft_memcpy(dest, src, 5);
-	printf("%s", dest);
+	char s1[10] = "isaddest";
+	char s2[10] = "isaddest";
+	printf("%d", ft_memcmp(s1, s2, 10));
+	
 }
