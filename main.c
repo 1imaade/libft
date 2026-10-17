@@ -15,7 +15,7 @@
 int main()
 {
 	char s1[10] = "isaddest";
-	char s2[10] = "isaddest";
+	char s2[10] = "isdddest";
 	printf("%d", ft_memcmp(s1, s2, 10));
 	
 }

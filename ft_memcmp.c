@@ -23,10 +23,9 @@ int ft_memcmp(const void *s1, const void *s2, size_t n)
 	i = 0;
 	while (i < n)
 	{
-		if (ps1[i] == ps2[i])
-			i++;
-		else if (ps1[i] != ps2[i])
+		if (ps1[i] != ps2[i])
 			return (ps1[i] - ps2[i]);
+		i++;
 	}
 	return (0);
 }

@@ -11,4 +11,4 @@ all:
 push:
 	@git add .
 	@git commit -m "$(filter-out $@,$(MAKECMDGOALS))"
-	@git push
+	@git push githb master
