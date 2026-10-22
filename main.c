@@ -10,19 +10,15 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-#include <stdio.h>
 
 int main()
 {
 
-	char src[20] = "imad ait test";
-	char dst[20] ;
-	char src1[20] = "imad ait test";
-	char dst1[20] ;
-	
-	ft_memmove(dst+2 ,src, 12);
-	ft_memcpy(dst1+2 ,src1, 12);
+	char src[9] = "12345678";
+	char dest[16] = "imaaad";
 
-	printf("%s\n" , dst);
-	printf("%s\n" , dst1);
+	long int x = ft_strlcat(dest, src, 50);
+	printf("%s\n" , dest);
+	printf("lenght = %ld\n" , x);
+	
 }

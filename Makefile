@@ -1,7 +1,7 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 MAIN = main.c
-SRC = main.c ft_memmove.c
+SRC = main.c ft_strlcat.c 
 
 
 all:
