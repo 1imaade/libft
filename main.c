@@ -15,12 +15,14 @@
 int main()
 {
 
-	char src[20] = "imad aitzigzaglive";
-	char dest[20];
-
-	printf("%zu\n", ft_strlcat(dest, src, 15));
-	printf("%s", dest);
-
+	char src[20] = "imad ait test";
+	char dst[20] ;
+	char src1[20] = "imad ait test";
+	char dst1[20] ;
 	
-	
+	ft_memmove(dst+2 ,src, 12);
+	ft_memcpy(dst1+2 ,src1, 12);
+
+	printf("%s\n" , dst);
+	printf("%s\n" , dst1);
 }
