@@ -10,11 +10,17 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
+#include <stdio.h>
 
 int main()
 {
 
-	char x = -23;
-	printf("%c", x);
+	char src[20] = "imad aitzigzaglive";
+	char dest[20];
+
+	printf("%zu\n", ft_strlcat(dest, src, 15));
+	printf("%s", dest);
+
+	
 	
 }
