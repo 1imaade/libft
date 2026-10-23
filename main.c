@@ -14,11 +14,15 @@
 int main()
 {
 
-	char src[9] = "abcdefg";
-	char dest[30] = "";
+    char src[14] = "imadaitlachar";
+	char dest[30] = "ab\0c";	
+	char ftsrc[14] = "imadaitlachar";
+	char ftdest[30] = "ab\0c";
 
-	long int x = ft_strlcat(dest, src, 7);
-	long int y = strcat(dest, src, 7);
-	printf("%s\n" , dest);
-	printf("lenght = %ld\n" , x);
+	long int x = ft_strlcat(dest, src, 0);
+	long int y = strlcat(ftdest, ftsrc, 0);
+	printf("strlcat    = %s\n" , dest);
+	printf("strlact    = lenght = %ld\n" , x);
+	printf("ft_strlcat = %s\n" , ftdest);
+	printf("ft_strlact = lenght = %ld\n" , y);
 }
