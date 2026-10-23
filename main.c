@@ -20,5 +20,4 @@ int main()
 	long int x = ft_strlcat(dest, src, 50);
 	printf("%s\n" , dest);
 	printf("lenght = %ld\n" , x);
-	
 }
