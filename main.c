@@ -10,14 +10,15 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-
+#include <string.h>
 int main()
 {
 
-	char src[9] = "12345678";
-	char dest[16] = "imaaad";
+	char src[9] = "abcdefg";
+	char dest[30] = "";
 
-	long int x = ft_strlcat(dest, src, 50);
+	long int x = ft_strlcat(dest, src, 7);
+	long int y = strcat(dest, src, 7);
 	printf("%s\n" , dest);
 	printf("lenght = %ld\n" , x);
 }
