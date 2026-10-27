@@ -10,19 +10,14 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-#include <string.h>
+
 int main()
 {
 
-    char src[14] = "imadaitlachar";
-	char dest[30] = "ab\0c";	
-	char ftsrc[14] = "imadaitlachar";
-	char ftdest[30] = "ab\0c";
+    char str[15] = "Hello, 1337!";
+    char str1[15] = "Hello, 1337!";
 
-	long int x = ft_strlcat(dest, src, 0);
-	long int y = strlcat(ftdest, ftsrc, 0);
-	printf("strlcat    = %s\n" , dest);
-	printf("strlact    = lenght = %ld\n" , x);
-	printf("ft_strlcat = %s\n" , ftdest);
-	printf("ft_strlact = lenght = %ld\n" , y);
+    printf("%s\n", ft_strdup(str));
+    printf("%s", strdup(str1));
+   
 }

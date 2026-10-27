@@ -2,17 +2,30 @@
 
 int ft_atoi(const char *nptr)
 {
-    
+    char number;
+    int result;
+    int sign;
+    int i;
+
+    sign = 1;
+    i = 0;
+    while (nptr[i] == ' ' || (nptr[i] >= 9 && nptr[i] <= 13)) 
+        i++;
+    if (nptr[i] == '-' || nptr[i] == '+')
+    {
+        if (nptr[i] == '-')
+            sign *= -1;
+        i++;
+    }
+    result = 0;
+    while (ft_isdigit(nptr[i]) == 1)
+    {
+        number = nptr[i];
+        result = result * 10 + number - '0';
+        i++;
+    }
+    return (result * sign);
 }
 
 
-
-
-// Its job is to convert a numeric string into an int.
-//      Input	    Return value
-//      "42"	        42
-//      "-42"    	    -42
-//      "+123"      	123
-//      "   456"	    456
-//      "42abc"  	    42
-//      "abc42"	        0
+// handel the overflow in your function 
