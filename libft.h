@@ -34,6 +34,7 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size);
 size_t  ft_strlcat(char *dst, const char *src, size_t size);
 int ft_atoi(const char *nptr);
 char    *ft_strdup(const char *s);
+void *ft_calloc(size_t n, size_t size);
 
 
 
