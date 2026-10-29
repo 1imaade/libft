@@ -12,10 +12,10 @@
 #include "libft.h"
 #include <stddef.h>
 
-void *ft_memchr(const void *s, int c, size_t n)
+void	*ft_memchr(const void *s, int c, size_t n)
 {
-	const unsigned char *ptr;
-	size_t i;
+	const unsigned char	*ptr;
+	size_t				i;
 
 	ptr = s;
 	i = 0;
@@ -27,5 +27,3 @@ void *ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
-
-

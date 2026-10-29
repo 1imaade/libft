@@ -14,11 +14,11 @@
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	unsigned char	*pdest;
+	unsigned char		*pdest;
 	const unsigned char	*psrc;
-	size_t	i;
+	size_t				i;
 
-	pdest = (unsigned char*)dest;
+	pdest = (unsigned char *)dest;
 	psrc = src;
 	i = 0;
 	if (!dest && !src)

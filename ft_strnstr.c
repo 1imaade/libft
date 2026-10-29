@@ -12,11 +12,11 @@
 
 #include "libft.h"
 
-char *ft_strnstr(const char *haystack, const char *needle, size_t len)
+char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 {
-	size_t i;
-	size_t l;
-	size_t j;
+	size_t	i;
+	size_t	l;
+	size_t	j;
 
 	l = 0;
 	while (needle[l])
@@ -24,7 +24,6 @@ char *ft_strnstr(const char *haystack, const char *needle, size_t len)
 	i = 0;
 	if (l == 0)
 		return ((char *)&haystack[i]);
-	
 	while (i < len && haystack[i])
 	{
 		j = 0;

@@ -13,10 +13,10 @@
 
 void	*ft_memset(void *s, int c, size_t n)
 {
-	unsigned char *ptr;
-	size_t i;
+	unsigned char	*ptr;
+	size_t			i;
 
-	ptr = (unsigned char*)s;
+	ptr = (unsigned char *)s;
 	i = 0;
 	while (i < n)
 	{
@@ -25,7 +25,6 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
-
 
 // int main()
 // {
@@ -41,5 +40,5 @@ void	*ft_memset(void *s, int c, size_t n)
 //     memset(&fp[3],numberp[3],1);
 //
 //     printf("%d",f);
-//     return 0;
+//     return (0);
 // }

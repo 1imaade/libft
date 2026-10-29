@@ -11,18 +11,17 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-int main()
+int	main(void)
 {
+	char *ptr;
 
-    char *ptr;
+	ptr = calloc(0, 0);
 
-    ptr = calloc(0, 0);
-   
-	if ( ptr == NULL)
-	    printf("the allocation falid");
-   
-	if ( ptr != NULL)
-	    printf("the allocation is valid");
+	if (ptr == NULL)
+		printf("the allocation falid");
+
+	if (ptr != NULL)
+		printf("the allocation is valid");
 
 	free(ptr);
 }

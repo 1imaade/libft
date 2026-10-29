@@ -12,11 +12,11 @@
 #include "libft.h"
 #include <stddef.h>
 
-int ft_memcmp(const void *s1, const void *s2, size_t n)
+int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	const unsigned char	*ps1;
 	const unsigned char	*ps2;
-	size_t	i;
+	size_t				i;
 
 	ps1 = s1;
 	ps2 = s2;
