@@ -13,11 +13,6 @@
 
 int main()
 {
-
-    char str[15] = "Hello, 1337!";
-    char str1[15] = "Hello, 1337!";
-
-    printf("%s\n", ft_strdup(str));
-    printf("%s", strdup(str1));
+	char 
    
 }
