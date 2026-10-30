@@ -12,15 +12,18 @@
 
 #include "libft.h"
 #include <stddef.h>
+#include <stdlib.h>
 
-void	*ft_calloc(size_t n, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
 	size_t			to;
 	unsigned char	*ptr;
 
-	if (n != 0 && (size > (size_t)-1 / n))
+	if (nmemb == 0 || size == 0)
+		return (malloc(1));
+	if (nmemb != 0 && (size > (size_t)-1 / nmemb))
 		return (NULL);
-	to = size * n;
+	to = size * nmemb;
 	ptr = malloc(to);
 	if (ptr == NULL)
 		return (NULL);

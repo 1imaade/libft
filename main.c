@@ -10,18 +10,12 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
+#include <stdio.h>
 
 int	main(void)
 {
-	char *ptr;
-
-	ptr = calloc(0, 0);
-
-	if (ptr == NULL)
-		printf("the allocation falid");
-
-	if (ptr != NULL)
-		printf("the allocation is valid");
-
-	free(ptr);
+	char s1[] = "xxxxxxxxx";
+	char set[] = "x";
+	printf("%s", ft_strtrim(s1, set));
+	return (0);
 }
