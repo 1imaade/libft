@@ -10,12 +10,28 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-#include <stdio.h>
 
-int	main(void)
+static size_t   count_word(char const *s ,char c)
 {
-	char s1[] = "xxxxxxxxx";
-	char set[] = "x";
-	printf("%s", ft_strtrim(s1, set));
-	return (0);
+    size_t  i;
+    size_t  word;
+
+    i = 0;
+    word = 0;
+    while (s[i])
+    {
+        if (s[i] != c && (i == 0 || s[i - 1] == c))
+            word++;
+        i++;
+    }
+    return (word);
+}
+static size_t  word_len(char const *s, char c)
+{
+    
+}
+int main()
+{
+    char str[] = "imad ,,, ait ,,,, lac";
+    printf("%ld", count_word(str, ','));
 }

@@ -10,33 +10,35 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
+#include <stddef.h>
+#include <stdlib.h>
 
-int	ft_end(char const *s1, char const *set)
+static int	ft_end(char const *s1, char const *set)
 {
 	int	len;
 	int	i;
 
-	len = ft_strlen(s1) - 1;
-	if (len > 0)
+	len = ft_strlen(s1);
+	if (len == 0)
+		return (-1);
+	len--;
+	while (len >= 0)
 	{
-		while (len >= 0)
+		i = 0;
+		while (set[i])
 		{
-			i = 0;
-			while (set[i])
-			{
-				if (s1[len] == set[i])
-					break ;
-				i++;
-			}
-			if (s1[len] != set[i])
+			if (s1[len] == set[i])
 				break ;
-			len--;
+			i++;
 		}
+		if (s1[len] != set[i])
+			break ;
+		len--;
 	}
 	return (len);
 }
 
-int	ft_start(char const *s1, char const *set)
+static int	ft_start(char const *s1, char const *set)
 {
 	int	i;
 	int	j;
@@ -63,20 +65,20 @@ char	*ft_strtrim(char const *s1, char const *set)
 	char	*p;
 	int		start;
 	int		end;
-	int		i;
 
 	end = ft_end(s1, set);
 	start = ft_start(s1, set);
+	if (end < start)
+	{
+		p = malloc(1);
+		if (p == NULL)
+			return (NULL);
+		p[0] = '\0';
+		return (p);
+	}
 	p = malloc((end - start + 2) * sizeof(char));
 	if (p == NULL)
 		return (NULL);
-	i = 0;
-	while (start <= end)
-	{
-		p[i] = s1[start];
-		i++;
-		start++;
-	}
-	p[i] = '\0';
+	ft_strlcpy(p, &s1[start], (end - start + 2));
 	return (p);
 }

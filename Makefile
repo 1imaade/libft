@@ -1,7 +1,7 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 MAIN = main.c
-SRC = ft_strtrim.c ft_strlen.c
+SRC = ft_isprint.c
 
 
 all:
