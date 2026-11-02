@@ -10,6 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
+#include <stddef.h>
 
 static size_t   count_word(char const *s ,char c)
 {
@@ -26,12 +27,25 @@ static size_t   count_word(char const *s ,char c)
     }
     return (word);
 }
-static size_t  word_len(char const *s, char c)
-{
-    
-}
+
 int main()
 {
-    char str[] = "imad ,,, ait ,,,, lac";
-    printf("%ld", count_word(str, ','));
+	char s[] = "hello,world,imad,ait,ait";
+	char **ptr;
+	size_t j = 0;
+	size_t cw = count_word(s, ',');
+	
+	ptr = ft_split(s, ',');
+	if (ptr == NULL)
+	{
+    printf("ft_split returned NULL\n");
+    return (1);
+	}
+	printf("original : '%s' \n----------------------------------------\n", s);
+	while (j < cw)
+	{
+		printf("string %ld : '%s' \n", j, ptr[j]);
+		j++;
+	}
+
 }
