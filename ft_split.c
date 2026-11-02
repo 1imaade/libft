@@ -45,32 +45,22 @@ static size_t	word_len(char const *s, size_t n, char c)
 	return (len);
 }
 
-static void	ft_free(char **ptr, size_t count_word)
+static void	ft_free(char **ptr, int nstr)
 {
-	while (count_word > 0)
+	while (nstr > 0)
 	{
-		free(ptr[count_word - 1]);
-		count_word--;
+		free(ptr[nstr - 1]);
+		nstr--;
 	}
 	free(ptr);
 }
 
-char	**ft_split(char const *s, char c)
+static int	ft_copalloc(char const *s, char **ptr, char c, int nstr)
 {
-	char	**ptr;
-	size_t	i;
-	size_t	nstr;
 	size_t	len;
-	size_t	word;
+	size_t	i;
 
-	if (s == NULL)
-		return (NULL);
-	word = count_word(s, c);
-	ptr = malloc((word + 1) * sizeof(*ptr));
-	if (ptr == NULL)
-		return (NULL);
 	i = 0;
-	nstr = 0;
 	while (s[i])
 	{
 		while (s[i] && s[i] == c)
@@ -82,12 +72,31 @@ char	**ft_split(char const *s, char c)
 		if (ptr[nstr] == NULL)
 		{
 			ft_free(ptr, nstr);
-			return (NULL);
+			return (-1);
 		}
 		ft_strlcpy(ptr[nstr], &s[i], (len + 1));
 		i += len;
 		nstr++;
 	}
+	return (nstr);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	char	**ptr;
+	int		nstr;
+	size_t	word;
+
+	nstr = 0;
+	if (s == NULL)
+		return (NULL);
+	word = count_word(s, c);
+	ptr = malloc((word + 1) * sizeof(*ptr));
+	if (ptr == NULL)
+		return (NULL);
+	nstr = ft_copalloc(s, ptr, c, nstr);
+	if (nstr == -1)
+		return (NULL);
 	ptr[nstr] = NULL;
 	return (ptr);
 }
