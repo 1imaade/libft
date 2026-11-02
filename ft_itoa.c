@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_itoa.c                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: aait-lac <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/02 19:04:03 by aait-lac          #+#    #+#             */
+/*   Updated: 2026/11/02 19:04:11 by aait-lac         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 #include <stdlib.h>
 
@@ -26,7 +38,7 @@ static int	len_int(int n)
 	return (len);
 }
 
-char	*ft_check(char *str, long nb, int i)
+static char	*ft_check(char *str, long nb, int i)
 {
 	if (nb == 0)
 		str[i] = '0';
