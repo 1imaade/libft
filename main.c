@@ -11,8 +11,18 @@
 /* ************************************************************************** */
 #include "libft.h"
 
+typedef struct	node
+{
+	int	age;
+	char name;
+	
+}	t_node;
 int	main(void)
 {
-	int n = -2147483648;
-	ft_putnbr_fd(n, 1);
+	t_node	p;
+	p.age = 10;
+	p.name = 'a';
+	
+	printf("%d\n", p.age);
+	printf("%c\n", p.name);
 }

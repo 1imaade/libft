@@ -1,10 +1,22 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strmapi.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: aait-lac <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/04 13:46:18 by aait-lac          #+#    #+#             */
+/*   Updated: 2026/11/04 13:46:19 by aait-lac         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	char *ptr;
-	size_t len;
-	size_t i;
+	char	*ptr;
+	size_t	len;
+	size_t	i;
 
 	i = 0;
 	len = ft_strlen(s);
