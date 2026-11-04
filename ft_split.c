@@ -12,7 +12,6 @@
 
 #include "libft.h"
 
-
 static size_t	count_word(char const *s, char c)
 {
 	size_t	i;

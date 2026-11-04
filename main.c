@@ -11,11 +11,8 @@
 /* ************************************************************************** */
 #include "libft.h"
 
-
-int main()
+int	main(void)
 {
-	int n = -24;
-	char *s;
-	s = ft_itoa(n);
-	printf("%s", s);
+	int n = -2147483648;
+	ft_putnbr_fd(n, 1);
 }

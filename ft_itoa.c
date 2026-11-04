@@ -38,7 +38,7 @@ static int	len_int(int n)
 	return (len);
 }
 
-static char	*ft_check(char *str, long nb, int i)
+static char	*ft_fill_number(char *str, long nb, int i)
 {
 	if (nb == 0)
 		str[i] = '0';
@@ -64,11 +64,11 @@ char	*ft_itoa(int n)
 	long	nb;
 
 	nb = n;
-	str = malloc(len_int(n) + 1);
+	leen = len_int(n);
+	str = malloc(leen + 1);
 	if (str == NULL)
 		return (NULL);
-	leen = len_int(n);
 	str[leen] = '\0';
 	i = leen - 1;
-	return (ft_check(str, nb, i));
+	return (ft_fill_number(str, nb, i));
 }

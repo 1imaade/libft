@@ -1,7 +1,7 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 MAIN = main.c
-SRC = ft_itoa.c
+SRC = ft_putnbr_fd.c ft_putchar_fd.c
 
 
 all:
