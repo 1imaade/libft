@@ -1,7 +1,7 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 MAIN = main.c
-FUN = ft_lstsize.c
+FUN = ft_lstiter.c
 SRC = ft_lstnew.c 
 
 
