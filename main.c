@@ -1,23 +1,13 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   main.c                                             :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: aait-lac <aait-lac@student.1337.ma>        +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/14 11:11:11 by aait-lac          #+#    #+#             */
-/*   Updated: 2026/10/14 11:11:20 by aait-lac         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-#include "libft.h"
 #include <stdio.h>
-#include <stdlib.h>
+#include "libft.h"
 
-int main()
+int main(void)
 {
-	char src[] = "hello";
-	char dest[20];
+    int number;
 
-	ft_memmove(dest, src, 5);
-	printf("%s", dest);
+    ft_memset(&number, 0, sizeof(number));
+    ((unsigned char *)&number)[0] = 0x39;
+    ((unsigned char *)&number)[1] = 0x05;
+
+    printf("%d", number);
 }

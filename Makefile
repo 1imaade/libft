@@ -1,21 +1,15 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
+NAME = test
 MAIN = main.c
-FUN = ft_memmove.c
-SRC = ft_strlcpy.c ft_strlen.c
-
 
 all:
-	@$(CC) $(CFLAGS) $(MAIN) $(FUN) $(SRC) -o a
-	@./a
+	@$(CC) $(CFLAGS) $(MAIN) -L. -lft -o $(NAME)
+	@./$(NAME)
 
-push:
-	@git add .
-	@git commit -m "$(filter-out $@,$(MAKECMDGOALS))"
-	@git push github master
+clean:
+	@rm -f $(NAME)
 
-norm:
-	@format $(FUN)
-	@norminette $(FUN)
+re: clean all
 
-
+.PHONY: all clean re

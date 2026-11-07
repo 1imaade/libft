@@ -14,17 +14,17 @@ SRC_BONUS = ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c \
             ft_lstmap.c
 OBJS = $(SRC:.c=.o)
 OBJS_BONUS = $(SRC_BONUS:.c=.o)
-
+.DEFAULT_GOAL := all
 %.o:%.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	ar cs $(NAME) $(OBJS)
+	ar rcs $(NAME) $(OBJS)
 
 bonus: $(NAME) $(OBJS_BONUS)
-	ar cs $(NAME) $(OBJS_BONUS)
+	ar rcs $(NAME) $(OBJS_BONUS)
 
 clean:
 	rm -f $(OBJS) $(OBJS_BONUS)
