@@ -15,19 +15,23 @@
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*nlist;
-	t_list	*last;
+	t_list	*newnode;
+	void	*content;
 
-	if (lst == NULL)
+	if (!lst)
 		return (NULL);
-
-	nlist = ft_lstnew(f(lst->content));
-	if (nlist->content == NULL)
-		del(nlist->content);
-
-	while (lst != NULL)
+	nlist = NULL;
+	while (lst)
 	{
-		last = ft_lstnew(f(lst->content));
-		ft_lstadd_back(&nlist, last);
+		content = f(lst->content);
+		newnode = ft_lstnew(content);
+		if (newnode == NULL)
+		{
+			del(content);
+			ft_lstclear(&nlist, del);
+			return (NULL);
+		}
+		ft_lstadd_back(&nlist, newnode);
 		lst = lst->next;
 	}
 	return (nlist);

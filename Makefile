@@ -1,8 +1,8 @@
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 MAIN = main.c
-FUN = ft_lstmap.c
-SRC = ft_lstnew.c 
+FUN = ft_memmove.c
+SRC = ft_strlcpy.c ft_strlen.c
 
 
 all:

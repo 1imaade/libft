@@ -13,7 +13,6 @@
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
-	size_t				i;
 	unsigned char		*pdest;
 	const unsigned char	*psrc;
 
@@ -23,12 +22,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	pdest = (unsigned char *)dest;
 	if (dest < src)
 	{
-		i = 0;
-		while (i < n)
-		{
-			pdest[i] = psrc[i];
-			i++;
-		}
+		ft_strlcpy(dest, src, n);
 	}
 	else if (dest > src)
 	{
