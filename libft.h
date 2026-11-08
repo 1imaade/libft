@@ -13,10 +13,9 @@
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <stdio.h>
 # include <stdlib.h>
-# include <string.h>
 # include <unistd.h>
+#include <string.h>
 
 // low level
 int					ft_isalpha(int c);

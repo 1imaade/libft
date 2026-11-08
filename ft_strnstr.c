@@ -18,9 +18,7 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 	size_t	l;
 	size_t	j;
 
-	l = 0;
-	while (needle[l])
-		l++;
+	l = ft_strlen(needle);
 	i = 0;
 	if (l == 0)
 		return ((char *)&haystack[i]);
