@@ -13,8 +13,8 @@
 
 static int	ft_end(char const *s1, char const *set)
 {
-	size_t	len;
-	int		i;
+	int	len;
+	int	i;
 
 	len = ft_strlen(s1);
 	if (len == 0)
