@@ -9,7 +9,6 @@
 /*   Updated: 2026/10/19 18:15:20 by aait-lac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
 
 int	ft_strncmp(const char s1[], const char s2[], size_t n)

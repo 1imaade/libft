@@ -10,31 +10,21 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-#include <stddef.h>
-#include <stdlib.h>
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	char	*ptr;
-	size_t	i;
-	size_t	j;
+	size_t	len1;
+	size_t	len2;
 
-	i = 0;
-	j = 0;
-	ptr = malloc((ft_strlen(s1) + ft_strlen(s2) + 1) * sizeof(char));
+	if (s1 == NULL || s2 == NULL)
+		return (NULL);
+	len1 = ft_strlen(s1);
+	len2 = ft_strlen(s2);
+	ptr = malloc((len1 + len2 + 1));
 	if (ptr == NULL)
 		return (NULL);
-	while (s1[i])
-	{
-		ptr[i] = s1[i];
-		i++;
-	}
-	while (s2[j])
-	{
-		ptr[i] = s2[j];
-		i++;
-		j++;
-	}
-	ptr[i] = '\0';
+	ft_strlcpy(ptr, s1, len1 + 1);
+	ft_strlcpy(&ptr[len1], s2, len2 + 1);
 	return (ptr);
 }

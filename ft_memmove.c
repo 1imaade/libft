@@ -15,7 +15,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	unsigned char		*pdest;
 	const unsigned char	*psrc;
-	
+
 	if (n == 0)
 		return (dest);
 	psrc = src;

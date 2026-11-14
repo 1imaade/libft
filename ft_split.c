@@ -9,7 +9,6 @@
 /*   Updated: 2026/11/02 13:04:25 by aait-lac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
 
 static size_t	count_word(char const *s, char c)

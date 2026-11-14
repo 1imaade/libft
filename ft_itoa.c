@@ -9,9 +9,7 @@
 /*   Updated: 2026/11/02 19:04:11 by aait-lac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
-#include <stdlib.h>
 
 static int	len_int(int n)
 {

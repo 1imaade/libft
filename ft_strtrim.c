@@ -10,13 +10,11 @@
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
-#include <stddef.h>
-#include <stdlib.h>
 
 static int	ft_end(char const *s1, char const *set)
 {
-	int	len;
-	int	i;
+	size_t	len;
+	int		i;
 
 	len = ft_strlen(s1);
 	if (len == 0)
