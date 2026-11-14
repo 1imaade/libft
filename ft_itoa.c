@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_itoa.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aait-lac <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: aait-lac <aait-lac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 19:04:03 by aait-lac          #+#    #+#             */
 /*   Updated: 2026/11/02 19:04:11 by aait-lac         ###   ########.fr       */

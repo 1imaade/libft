@@ -16,16 +16,10 @@ The result is a static library called `libft.a`, which can be reused in future C
 
 Clone the repository and enter the project directory.
 
-Compile the mandatory functions:
+Compile the library (mandatory functions):
 
 ```bash
 make
-```
-
-Compile the bonus functions:
-
-```bash
-make bonus
 ```
 
 Remove object files:
@@ -64,11 +58,11 @@ Run it:
 
 ```bash
 ./program
-```
+``````
 
 ## Library Description
 
-The library contains mandatory functions divided into several categories, as well as bonus functions for linked-list manipulation.
+The library contains three parts of functions covering character checking, memory manipulation, string operations, additional utilities, and linked-list manipulation.
 
 ### Part 1: Libc Functions
 
@@ -121,15 +115,15 @@ The library contains mandatory functions divided into several categories, as wel
 - `ft_putendl_fd`: writes a string followed by a newline.
 - `ft_putnbr_fd`: writes an integer to a file descriptor.
 
-### Part 3: Linked List Functions (Bonus)
+### Part 3: Linked List Functions
 
-The bonus part introduces singly linked lists using the `t_list` structure.
+This part introduces singly linked lists using the `t_list` structure.
 
 Each node contains:
 - `content`: a pointer to the node's data.
-- `next`: a pointer to the next node.
+- `next`: a pointer to the next node, or `NULL` if it is the last node.
 
-The bonus functions are:
+The linked-list functions are:
 
 - `ft_lstnew`: creates a new list node.
 - `ft_lstadd_front`: adds a node to the beginning of a list.
@@ -140,7 +134,7 @@ The bonus functions are:
 - `ft_lstclear`: deletes and frees an entire list.
 - `ft_lstiter`: applies a function to each node's content.
 - `ft_lstmap`: creates a new list by applying a function to each node's content.
-
+- 
 ## Resources
 
 ### Documentation
@@ -156,8 +150,8 @@ Discussions and knowledge sharing with fellow students helped improve understand
 
 ### AI Usage
 
-AI was used as a support tool during the learning process. It helped clarify C programming concepts, explain how standard library functions work, discuss different approaches to problems, and improve understanding of the project requirements.
+AI was used as a learning and support tool throughout the project. It helped me understand C programming concepts, clarify how standard library functions work, and better understand the project requirements.
 
-It was also used to review code, point out possible mistakes, explain compiler errors, and discuss edge cases and testing strategies. These discussions helped develop problem-solving skills and a better understanding of the code.
+I also used AI to discuss implementation approaches, review my code, understand compiler errors, identify possible edge cases, and improve my testing strategies.
 
-The implementation of the project and the final decisions were made by the student. AI was not used to generate the project's functions or provide ready-made solutions.
+All functions were implemented by me. AI was used to support my learning and understanding, not to generate ready made implementations of the project functions.

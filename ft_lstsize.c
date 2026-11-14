@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aait-lac <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: aait-lac <aait-lac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 18:49:33 by aait-lac          #+#    #+#             */
 /*   Updated: 2026/11/04 18:49:36 by aait-lac         ###   ########.fr       */

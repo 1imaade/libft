@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_putstr_fd.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aait-lac <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: aait-lac <aait-lac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:45:14 by aait-lac          #+#    #+#             */
 /*   Updated: 2026/11/04 13:45:16 by aait-lac         ###   ########.fr       */

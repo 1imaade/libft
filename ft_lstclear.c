@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aait-lac <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: aait-lac <aait-lac@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 20:12:21 by aait-lac          #+#    #+#             */
 /*   Updated: 2026/11/06 20:12:22 by aait-lac         ###   ########.fr       */

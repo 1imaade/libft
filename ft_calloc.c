@@ -9,7 +9,6 @@
 /*   Updated: 2026/10/29 15:58:24 by aait-lac         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 #include "libft.h"
 
 void	*ft_calloc(size_t nmemb, size_t size)
