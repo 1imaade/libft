@@ -17,6 +17,8 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 	t_list	*p;
 	t_list	*curr;
 
+	if (!lst || !del)
+		return ;
 	p = *lst;
 	while (p != NULL)
 	{

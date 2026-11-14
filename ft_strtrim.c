@@ -64,6 +64,8 @@ char	*ft_strtrim(char const *s1, char const *set)
 	int		start;
 	int		end;
 
+	if (!s1 || !set)
+		return (NULL);
 	end = ft_end(s1, set);
 	start = ft_start(s1, set);
 	if (end < start)
