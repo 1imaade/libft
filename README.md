@@ -58,7 +58,7 @@ Run it:
 
 ```bash
 ./program
-``````
+```
 
 ## Library Description
 
@@ -134,7 +134,7 @@ The linked-list functions are:
 - `ft_lstclear`: deletes and frees an entire list.
 - `ft_lstiter`: applies a function to each node's content.
 - `ft_lstmap`: creates a new list by applying a function to each node's content.
-- 
+
 ## Resources
 
 ### Documentation
